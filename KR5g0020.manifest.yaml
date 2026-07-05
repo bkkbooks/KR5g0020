@@ -25,12 +25,13 @@ entity_encoding:
   identifier: bkk:encoding/kanripo-pua-v1
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 editions:
-- {short: HFL, label: 【正統道藏・涵芬樓版】}
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
 assets:
   parts:
-  - {seq: 0, filename: KR5g0020_000.yaml, hash: 'sha256:281f8aede0174ca5c028e1b173a69cf5de693ba9699d9e6e7b45058f31aa0789'}
+  - {seq: 0, filename: KR5g0020_000.yaml, hash: 'sha256:35b785d22ccb92a14551c0e06a54b4b5b641d697bfef088a0fa8dd10eef09970'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5g0020_000.markers.yaml, hash: 'sha256:d495845bbdda18fb5e33c9dd78c6863f6760defba664f1ac48fad4a2cf019009'}
+  - {seq: 0, role: markers, filename: assets/KR5g0020_000.markers.yaml, hash: 'sha256:dc3fff8ea666742e55ef658842e6d37ee45d2983865b63353a683ab4d2868b8f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -42,7 +43,4 @@ table_of_contents:
   label: juan 000
   type: section
   level: 1
-hash: sha256:9430a2b0c5c6aca7b5e3ddfc4743184f99406a36e429049be93af9499974fd48
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:db9414e21642b7c17b64b8d245b4e35b10296b46101682c45cc1384c322223fe
