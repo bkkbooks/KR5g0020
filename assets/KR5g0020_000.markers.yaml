@@ -433,9 +433,11 @@ markers:
   - {type: punctuation, offset: 684, content: ，, id: KR5g0020_krp_000-bkkpn124}
   - {type: punctuation, offset: 688, content: ，, id: KR5g0020_krp_000-bkkpn125}
   - {type: punctuation, offset: 688, content: (, id: KR5g0020_krp_000-bkkpn126}
+  - {type: voice, offset: 688, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 689, content: ), id: KR5g0020_krp_000-bkkpn127}
   - {type: punctuation, offset: 693, content: ，, id: KR5g0020_krp_000-bkkpn128}
   - {type: punctuation, offset: 693, content: (, id: KR5g0020_krp_000-bkkpn129}
+  - {type: voice, offset: 693, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 694, content: ), id: KR5g0020_krp_000-bkkpn130}
   - {type: punctuation, offset: 699, content: ，, id: KR5g0020_krp_000-bkkpn131}
   - {type: 'kr:newline', offset: 699, content: '
@@ -517,6 +519,7 @@ markers:
       ', id: KR5g0020_krp_000-bkkkrnewl71}
   - {type: line-break, offset: 824, content: '', id: KR5g0020_HFL_000-004b01}
   - {type: punctuation, offset: 824, content: (, id: KR5g0020_krp_000-bkkpn151}
+  - {type: voice, offset: 824, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 825, content: ), id: KR5g0020_krp_000-bkkpn152}
   - {type: punctuation, offset: 831, content: ，, id: KR5g0020_krp_000-bkkpn153}
   - {type: 'kr:newline', offset: 841, content: '
@@ -598,6 +601,7 @@ markers:
   - {type: line-break, offset: 979, content: '', id: KR5g0020_HFL_000-005a03}
   - {type: indent, offset: 979, content: 　　, id: KR5g0020_krp_000-bkkind23}
   - {type: punctuation, offset: 979, content: (, id: KR5g0020_krp_000-bkkpn179}
+  - {type: voice, offset: 979, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 980, content: ), id: KR5g0020_krp_000-bkkpn180}
   - {type: 'kr:newline', offset: 981, content: '
 
@@ -655,4 +659,4 @@ markers:
 
       ', id: KR5g0020_krp_000-bkkkrnewl94}
   back: []
-hash: sha256:e9af2ecae6922e5a12d06c84acf5e082724f4303619e7e5d0ff1f8f6234e893e
+hash: sha256:2c943f50cbf80e291865ca7eab0f34016c88bc74565cdd5709e6ac80bec70b47
